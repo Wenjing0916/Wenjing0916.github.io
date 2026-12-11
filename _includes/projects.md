@@ -23,7 +23,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="periodical"><em>Urban Forestry & Urban Greening</em>, Jan. 2026</div>
     <div class="pub-summary">Examining how extreme heat, cold, heavy precipitation, and violent crime relate to park visitation across neighborhoods with different poverty levels.</div>
     <div class="links">
-      <a href="assets/files/UFUG2026.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <!-- <a href="assets/files/UFUG2026.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
   </div>
 </div>
@@ -46,7 +46,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="periodical"><em>Journal of Planning Education and Research</em>, Nov. 2025</div>
     <div class="pub-summary">Enabling computationally efficient, high-resolution prediction of spatiotemporal human heat stress through physics-AI hybrid modeling to support heat-adaptive campus planning.</div>
     <div class="links">
-      <a href="assets/files/JPER2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <!-- <a href="assets/files/JPER2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
   </div>
 </div>
@@ -68,7 +68,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="periodical"><em>Environmental Impact Assessment Review</em>, Jan. 2026</div>
     <div class="pub-summary">Organizing AI applications into an urban heat governance framework spanning prediction and early warning, monitoring and assessment, mitigation and adaptation, and scenario simulation and decision support.</div>
     <div class="links">
-      <a href="assets/files/EIAR2026.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <!-- <a href="assets/files/EIAR2026.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
   </div>
 </div>
@@ -92,7 +92,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="periodical"><em>Journal of Transport Geography</em>, Feb. 2024</div>
     <div class="pub-summary">Examining spatial differences in the relationships of weather, air pollution, and street-view features with cycling on weekdays and weekends.</div>
     <div class="links">
-      <a href="assets/files/JTG2024.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <!-- <a href="assets/files/JTG2024.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
   </div>
 </div>
@@ -116,7 +116,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="periodical"><em>Environment and Planning B: Urban Analytics and City Science</em>, Mar. 2025</div>
     <div class="pub-summary">Integrating climate projections, infrastructure vulnerabilities, and socioeconomic disparities into land-use planning and building codes for heatwaves, flooding, and other climate hazards.</div>
     <div class="links">
-      <a href="assets/files/EPB2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <!-- <a href="assets/files/EPB2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
   </div>
 </div>
@@ -139,7 +139,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="periodical"><em>Annals of GIS</em>, Feb. 2025</div>
     <div class="pub-summary">Incorporating human behavior, spatial context, and urban systems knowledge into AI modeling through a reciprocal exchange between AI and urban science.</div>
     <div class="links">
-      <a href="assets/files/Ann. GIS2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <!-- <a href="assets/files/Ann. GIS2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
   </div>
 </div>
