@@ -66,7 +66,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="title"><a href="https://doi.org/10.1016/j.eiar.2026.108363" target="_blank">Artificial intelligence applications in urban extreme heat management: A systematic review of forecasting, monitoring, mitigation and decision support</a></div>
     <div class="author">Rui, J., Shabrina, Z., & <strong>Gong, W.*</strong></div>
     <div class="periodical"><em>Environmental Impact Assessment Review</em>, Jan. 2026</div>
-    <div class="pub-summary">Organizing AI applications into an urban heat governance framework spanning prediction and early warning, monitoring and assessment, mitigation and adaptation, and scenario simulation and decision support.</div>
+    <div class="pub-summary">Mapping AI applications across four stages of urban heat governance: forecasting, risk assessment, mitigation and adaptation, and decision support.</div>
     <div class="links">
       <!-- <a href="assets/files/EIAR2026.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
@@ -114,7 +114,7 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
     <div class="title"><a href="https://doi.org/10.1177/23998083251330940" target="_blank">Urban planning and IPCC-like city assessments integration for climate-resilient cities</a></div>
     <div class="author">Ye, X., Yigitcanlar, T., Xu, Y., Head, M., Hang, Y., Sanchez, T., <strong>Gong, W.</strong> and Niyogi, D.</div>
     <div class="periodical"><em>Environment and Planning B: Urban Analytics and City Science</em>, Mar. 2025</div>
-    <div class="pub-summary">Integrating climate projections, infrastructure vulnerabilities, and socioeconomic disparities into land-use planning and building codes for heatwaves, flooding, and other climate hazards.</div>
+    <div class="pub-summary">Integrating climate projections and socioeconomic disparities into urban planning for heatwaves, flooding, and infrastructure resilience.</div>
     <div class="links">
       <!-- <a href="assets/files/EPB2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
     </div>
