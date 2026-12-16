@@ -38,6 +38,7 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 -->
 <div style="max-height: 230px; overflow-y: auto; padding: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); border-radius: 8px; background-color: #fafafa; font-size: 15px; line-height: 1.6;">
   <ul style="list-style-type: disc; padding-left: 20px; margin: 0;">
+  <li><strong>[Dec. 2026]</strong> 📝 My first-author paper on hyperlocal environmental hazard modeling has been provisionally accepted for publication in the <strong><em>International Journal of Geographical Information Science</em></strong>.</li>
   <li><strong>[Nov. 2026]</strong> 🗣️ Invited to give a guest lecture on 3D GIS for the course <em>GIS in Landscape and Urban Planning</em> at TAMU.</li>
   <li><strong>[Oct. 2026]</strong> 😊 My two abstracts were accepted for presentation at <strong>AGU 2026</strong>, focusing on hyperlocal PM₂.₅ mapping with Earth embeddings and extreme heat exposure in African slums.</li>
   <li><strong>[Oct. 2026]</strong> 🏆 My poster on heat stress forecasting won <strong>Second Place (Jury Vote)</strong> in the Graduate Poster Session at the COA AI Symposium at TAMU.</li>
@@ -48,9 +49,9 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
   <li><strong>[Mar. 2026]</strong> 🏆 Honored to receive <strong>Environmental Perception and Behavior Geography (EPBG) Travel Grant</strong> from <em>AAG 2026</em>.</li>
   <li><strong>[Feb. 2026]</strong> 👏 Honored to receive <strong>International Geographic Information Fund (IGIF) Scholarship Award</strong> from <em>AAG 2026</em>.</li>
   <li><strong>[Feb. 2026]</strong> 🏆 Honored to receive <strong>Applied Geography Specialty Group Annual Meeting Award</strong> from <em>AAG 2026</em>.</li>
-  <li><strong>[Jan. 2026]</strong> 📝 My corresponding-authored paper was published in <em>Environmental Impact Assessment Review</em>.</li>
-  <li><strong>[Jan. 2026]</strong> 📝 My first-authored article was published in <em>Urban Forestry & Urban Greening</em>.</li>
-  <li><strong>[Oct. 2025]</strong> 📝 My first-authored article was accepted for publication in <em>Journal of Planning Education and Research (JPER)</em>, the flagship journal in planning.</li>
+  <li><strong>[Jan. 2026]</strong> 📝 My corresponding-author paper was published in <strong><em>Environmental Impact Assessment Review</em></strong>.</li>
+  <li><strong>[Jan. 2026]</strong> 📝 My first-author article was published in <strong><em>Urban Forestry & Urban Greening</em></strong>.</li>
+  <li><strong>[Oct. 2025]</strong> 📝 My first-author article was accepted for publication in <strong><em>Journal of Planning Education and Research (JPER)</em></strong>, the flagship journal in planning.</li>
   <li><strong>[Jul. 2025]</strong> 👏 Honored to receive the Texas A&M Institute of Data Science (TAMIDS) Student Ambassador Scholarship.</li>
   <li><strong>[Jun. 2025]</strong> 🤝 Started serving as the <strong>Managing Editor</strong> for <em>Computational Urban Science</em> (IF: 3.2).</li>
   <li><strong>[Apr. 2025]</strong> 🗣️ Gave a talk on the Virtual Consulting Office for the <em>UCGIS I-GUIDE 2024–2025 Community Champions</em>.</li>
@@ -70,7 +71,7 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 <strong>Graduate Certificate in Geographic Information Science (Department of Geography)</strong><br>
 <strong style="color:#500000">Texas A&M University, College Station, USA</strong><br>
 Chair: Dr. Lingqian (Ivy) Hu, Co-Chair: Dr. Xinyue Ye, Committee members: Dr. Galen Newman and Dr. Lei Zou<br>
-Selected Quantitative Coursework: CSCE689 SPTP: Generative AI; CSCE689 SPTP: Graph ML; STAT647 Spatial Statistics; GEOG678 WebGIS; GEOG660 Applications in GIS; GEOG665 GIS Modelling<br>
+Selected Quantitative Coursework: GEOG660 Applications in GIS; GEOG665 GIS Modelling; GEOG678 WebGIS; STAT647 Spatial Statistics; CSCE689 SPTP: Generative AI; CSCE689 SPTP: Graph ML<br>
 </div>
 <div class="entry">
 <strong>[2019–2022] M.E., Architecture (Urban Study)</strong><br>

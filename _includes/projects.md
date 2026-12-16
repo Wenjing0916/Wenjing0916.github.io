@@ -7,6 +7,28 @@ Edit tags="..." in each paper's publication-tags include, directly above its tit
 <div class="publications">
 <ol class="bibliography">
 
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/IJGIS2026.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">IJGIS</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    {% include publication-tags.html tags="GeoAI|Climate & Environmental Risk" %}
+    <div class="title"><a>Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning</a></div>
+    <div class="author"><strong>Gong, W.</strong>, Wu, K., Huang, X., Yang, Y. & Ye, X.</div>
+    <div class="periodical"><em>International Journal of Geographical Information Science</em>, Dec. 2026</div>
+    <div class="pub-summary">Integrating spatial statistics, GeoAI, and Earth embeddings for high-resolution PM2.5 mapping from sparse and unevenly distributed sensor observations.</div>
+    <div class="links">
+      <!-- <a href="assets/files/JPER2025.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
+    </div>
+  </div>
+</div>
+</li>
+
+
 
 <li>
 <div class="pub-row">
