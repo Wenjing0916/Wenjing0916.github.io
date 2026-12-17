@@ -113,10 +113,9 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 </div>
 
 
-## Publications
-*See Google Scholar for the full list of publications.*
-<span id="publications" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-<!-- Projects Section -->
+<h2 id="research"><span id="publications"></span>Research</h2>
+<p><em>See <a href="{{ site.google_scholar | escape }}">Google Scholar</a> for the full list of publications.</em></p>
+
 {% include_relative _includes/projects.md %}
 
 
