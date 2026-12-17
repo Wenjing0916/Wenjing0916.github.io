@@ -25,9 +25,9 @@ layout: homepage
 ## About Me
 <span id="about" style="display: block; margin-top: -100px; padding-top: 100px;"></span>
 Greetings,😀! I'm Wenjing Gong, a Ph.D. student in Urban and Regional Science at Texas A&M University, co-advised by <a href="https://www.arch.tamu.edu/staff/lingqian-ivy-hu/" target="_blank">Dr. Lingqian (Ivy) Hu</a> and <a href="https://geography.ua.edu/people/xinyue-ye/" target="_blank">Dr. Xinyue Ye</a>. My interdisciplinary academic training equips me with the diverse perspectives needed to tackle complex socio-environmental challenges. My current research <strong>develops and leverages data-driven and geospatial approaches to understand risks from climate extremes and environmental hazards and to inform human-centered adaptation and resilience</strong>. Specifically, my research interests center on three interconnected areas:  
-* **GeoAI for Climate and Environment**: Developing efficient, robust, and generalizable geospatial AI approaches to address challenges related to data scarcity, computational constraints, and spatial transferability in climate and environmental modeling.
-* **Human–Environment–Climate Nexus**: Investigating how climate and environmental hazards interact with urban systems and human behavior to shape exposure, health, and adaptation, informing climate-resilient urban and environmental planning.  
-* **Earth Observation and Urban Sensing**: Leveraging remote sensing imagery, Earth embeddings, mobility data, and social sensing to characterize environmental conditions and human dynamics across spatial and temporal scales.
+* **GeoAI for Spatial Inference and Forecasting**: Developing efficient, robust, and generalizable GeoAI methods for spatiotemporal modeling, with a primary focus on climate and environmental hazards.
+* **Climate Hazards and Human Dynamics**: Investigating how climate extremes and environmental hazards shape human mobility, exposure, health, and socioeconomic inequalities.
+* **Adaptation Planning and Decision Support**: Translating environmental risk assessments into actionable planning strategies and decision support for adaptation and resilience.
 
 Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 <!-- (Updated on 10/2026) -->

@@ -11,7 +11,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
 <div class="research-group">
   <h3><span>01</span>GeoAI for Spatial Inference and Forecasting</h3>
-  <p class="research-description">Developing efficient, robust, and generalizable GeoAI methods, with a primary focus on climate and environmental hazards.</p>
+  <p class="research-description">Developing efficient, robust, and generalizable GeoAI methods for spatiotemporal modeling, with a primary focus on climate and environmental hazards.</p>
   <ol class="bibliography">
 
 <li>
@@ -84,7 +84,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
 <div class="research-group">
   <h3><span>02</span>Climate Hazards and Human Dynamics</h3>
-  <p class="research-description">Investigating how climate and environmental hazards shape human mobility, exposure, health, and socioeconomic inequalities.</p>
+  <p class="research-description">Investigating how climate extremes and environmental hazards shape human mobility, exposure, health, and socioeconomic inequalities.</p>
   <ol class="bibliography">
 
 <li>
@@ -118,7 +118,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
     <div class="title"><a href="https://doi.org/10.1016/j.jtrangeo.2024.103799" target="_blank">Deciphering urban bike-sharing patterns: An in-depth analysis of natural environment and visual quality in New York's Citi bike system</a></div>
     <div class="author"><strong>Gong, W.</strong>, Rui, J., Li, T.</div>
     <div class="periodical"><em>Journal of Transport Geography</em>, Feb. 2024</div>
-    <div class="pub-summary">Examining spatial differences in the relationships of weather, air pollution, and street-view features with cycling on weekdays and weekends.</div>
+    <div class="pub-summary">Analyzing spatial differences in the relationships of weather, air pollution, and street-view features with cycling on weekdays and weekends.</div>
   </div>
 </div>
 </li>
@@ -158,7 +158,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
 <div class="research-group">
   <h3><span>03</span>Adaptation Planning and Decision Support</h3>
-  <p class="research-description">Translating environmental risk assessments into planning strategies and decision support for adaptation and resilience.</p>
+  <p class="research-description">Translating environmental risk assessments into actionable planning strategies and decision support for adaptation and resilience.</p>
   <ol class="bibliography">
 
 <li>
