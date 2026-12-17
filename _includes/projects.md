@@ -116,7 +116,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
   <div class="col-sm-9">
     {% include publication-tags.html tags="Weather|Air Quality|Cycling" %}
     <div class="title"><a href="https://doi.org/10.1016/j.jtrangeo.2024.103799" target="_blank">Deciphering urban bike-sharing patterns: An in-depth analysis of natural environment and visual quality in New York's Citi bike system</a></div>
-    <div class="author"><strong>Gong, W.</strong>, Rui, J., Li, T.</div>
+    <div class="author"><strong>Gong, W.</strong>, Rui, J., & Li, T.</div>
     <div class="periodical"><em>Journal of Transport Geography</em>, Feb. 2024</div>
     <div class="pub-summary">Analyzing spatial differences in the relationships of weather, air pollution, and street-view features with cycling on weekdays and weekends.</div>
   </div>
