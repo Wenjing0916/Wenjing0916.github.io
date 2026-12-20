@@ -38,7 +38,7 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 -->
 <div style="max-height: 230px; overflow-y: auto; padding: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); border-radius: 8px; background-color: #fafafa; font-size: 15px; line-height: 1.6;">
   <ul style="list-style-type: disc; padding-left: 20px; margin: 0;">
-  <li><strong>[Dec. 2026]</strong> 📝 My first-author paper on hyperlocal environmental hazard modeling has been provisionally accepted for publication in the <strong><em>International Journal of Geographical Information Science</em></strong>.</li>
+  <li><strong>[Dec. 2026]</strong> 📝 My first-author paper on hyperlocal environmental hazard modeling was accepted for publication in the <strong><em>International Journal of Geographical Information Science</em></strong>.🎉</li>
   <li><strong>[Nov. 2026]</strong> 🗣️ Invited to give a guest lecture on 3D GIS for the course <em>GIS in Landscape and Urban Planning</em> at TAMU.</li>
   <li><strong>[Oct. 2026]</strong> 😊 My two abstracts were accepted for presentation at <strong>AGU 2026</strong>, focusing on hyperlocal PM₂.₅ mapping with Earth embeddings and extreme heat exposure in African slums.</li>
   <li><strong>[Oct. 2026]</strong> 🏆 My poster on heat stress forecasting won <strong>Second Place (Jury Vote)</strong> in the Graduate Poster Session at the COA AI Symposium at TAMU.</li>
