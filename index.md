@@ -24,7 +24,8 @@ layout: homepage
 
 ## About Me
 <span id="about" style="display: block; margin-top: -100px; padding-top: 100px;"></span>
-Greetings,😀! I'm Wenjing Gong, a Ph.D. student in Urban and Regional Science at Texas A&M University, co-advised by <a href="https://www.arch.tamu.edu/staff/lingqian-ivy-hu/" target="_blank">Dr. Lingqian (Ivy) Hu</a> and <a href="https://geography.ua.edu/people/xinyue-ye/" target="_blank">Dr. Xinyue Ye</a>. My interdisciplinary academic training equips me with the diverse perspectives needed to tackle complex socio-environmental challenges. My current research <strong>develops and leverages data-driven and geospatial approaches to understand risks from climate extremes and environmental hazards and to inform human-centered adaptation and resilience</strong>. Specifically, my research interests center on three interconnected areas:  
+Greetings,😀! I'm Wenjing Gong, a Ph.D. student in Urban and Regional Science at Texas A&M University, co-advised by <a href="https://www.arch.tamu.edu/staff/lingqian-ivy-hu/" target="_blank">Dr. Lingqian (Ivy) Hu</a> and <a href="https://geography.ua.edu/people/xinyue-ye/" target="_blank">Dr. Xinyue Ye</a>. I am also pursuing a Graduate Certificate in Geographic Information Science from the Department of Geography. My interdisciplinary academic training equips me with the diverse perspectives needed to tackle complex socio-environmental challenges. My current research <strong>develops and leverages data-driven and geospatial approaches to understand risks from climate extremes and environmental hazards and to inform human-centered adaptation and resilience</strong>. Specifically, my research interests center on three interconnected areas:
+
 * **GeoAI for Spatial Inference and Forecasting**: Developing efficient, robust, and generalizable GeoAI methods for spatiotemporal modeling, with a primary focus on climate and environmental hazards.
 * **Climate Hazards and Human Dynamics**: Investigating how climate extremes and environmental hazards shape human mobility, exposure, health, and socioeconomic inequalities.
 * **Adaptation Planning and Decision Support**: Translating environmental risk assessments into actionable planning strategies and decision support for adaptation and resilience.
@@ -62,6 +63,12 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
   <li><strong>[Aug. 2024]</strong> 🎓 Began Ph.D. program in Urban & Regional Science at Texas A&M University.</li>
   </ul>
 </div>
+
+
+<h2 id="research"><span id="publications"></span>Research</h2>
+<!-- <p><em>See <a href="{{ site.google_scholar | escape }}">Google Scholar</a> for the full list of publications.</em></p> -->
+
+{% include_relative _includes/projects.md %}
 
 
 ## Education
@@ -111,12 +118,6 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 <strong>[2022–2024] Designer and Planner</strong><br>
 <strong style="color:#500000">Architecture Design & Research Institute of Tongji University, Shanghai, China</strong>
 </div>
-
-
-<h2 id="research"><span id="publications"></span>Research</h2>
-<p><em>See <a href="{{ site.google_scholar | escape }}">Google Scholar</a> for the full list of publications.</em></p>
-
-{% include_relative _includes/projects.md %}
 
 
 ## Awards & Honors
