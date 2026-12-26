@@ -64,6 +64,7 @@ screen and (min-width: 480px) {
 }
 
 .research-group h3 {
+  margin-bottom: 10px;
   display: flex;
   align-items: baseline;
   gap: 12px;
