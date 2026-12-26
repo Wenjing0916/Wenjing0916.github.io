@@ -66,7 +66,7 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 
 
 <h2 id="research"><span id="publications"></span>Research</h2>
-<!-- <p><em>See <a href="{{ site.google_scholar | escape }}">Google Scholar</a> for the full list of publications.</em></p> -->
+<p><em>See <a href="{{ site.google_scholar | escape }}">Google Scholar</a> for the full list of publications.</em></p>
 
 {% include_relative _includes/projects.md %}
 

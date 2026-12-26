@@ -11,7 +11,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
 <div class="research-group">
   <h3><span>01</span>GeoAI for Spatial Inference and Forecasting</h3>
-  <p class="research-description">Developing efficient, robust, and generalizable GeoAI methods for spatiotemporal modeling, with a primary focus on climate and environmental hazards.</p>
+  <!-- <p class="research-description">Developing efficient, robust, and generalizable GeoAI methods for spatiotemporal modeling, with a primary focus on climate and environmental hazards.</p> -->
   <ol class="bibliography">
 
 <li>
@@ -84,7 +84,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
 <div class="research-group">
   <h3><span>02</span>Climate Hazards and Human Dynamics</h3>
-  <p class="research-description">Investigating how climate extremes and environmental hazards shape human mobility, exposure, health, and socioeconomic inequalities.</p>
+  <!-- <p class="research-description">Investigating how climate extremes and environmental hazards shape human mobility, exposure, health, and socioeconomic inequalities.</p> -->
   <ol class="bibliography">
 
 <li>
@@ -158,7 +158,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
 <div class="research-group">
   <h3><span>03</span>Adaptation Planning and Decision Support</h3>
-  <p class="research-description">Translating environmental risk assessments into actionable planning strategies and decision support for adaptation and resilience.</p>
+  <!-- <p class="research-description">Translating environmental risk assessments into actionable planning strategies and decision support for adaptation and resilience.</p> -->
   <ol class="bibliography">
 
 <li>
