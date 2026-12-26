@@ -40,7 +40,7 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
   <ul style="list-style-type: disc; padding-left: 20px; margin: 0;">
   <li><strong>[Dec. 2026]</strong> 📝 My first-author paper on hyperlocal environmental hazard modeling was accepted for publication in the <strong><em>International Journal of Geographical Information Science</em></strong>.🎉</li>
   <li><strong>[Nov. 2026]</strong> 🗣️ Invited to give a guest lecture on 3D GIS for the course <em>GIS in Landscape and Urban Planning</em> at TAMU.</li>
-  <li><strong>[Oct. 2026]</strong> 😊 My two abstracts were accepted for presentation at <strong>AGU 2026</strong>, focusing on hyperlocal PM₂.₅ mapping with Earth embeddings and extreme heat exposure in African slums.</li>
+  <li><strong>[Oct. 2026]</strong> 😊 My two abstracts were accepted for presentation at <strong>AGU 2026</strong>, focusing on hyperlocal PM2.5 mapping with Earth embeddings and extreme heat exposure in African slums.</li>
   <li><strong>[Oct. 2026]</strong> 🏆 My poster on heat stress forecasting won <strong>Second Place (Jury Vote)</strong> in the Graduate Poster Session at the COA AI Symposium at TAMU.</li>
   <li><strong>[Aug. 2026]</strong> 📝 Our CS coursework paper on agents for disaster management has been accepted as a full paper in the Applications Track of the <strong>34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems</strong>.</li>
   <li><strong>[Aug. 2026]</strong> 🗣️ Invited to present my recent work on GeoAI for hyperlocal environmental hazards at the <strong>2026 International Symposium on Spatiotemporal Data Science</strong>.</li>
@@ -122,12 +122,13 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 ## Presentations
 *Conferences*
 <span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* **Gong, W.** Hyperlocal PM₂.₅ Inference with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
+* **Gong, W.**, Yang, Y., Huang, X., Ye, X., Wu, K. Hyperlocal PM2.5 Mapping with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA (Oral).
+* **Gong, W.** Hyperlocal PM2.5 Inference with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
 * **Gong, W.** Mapping Extreme Heat Exposure and Environmental Deprivation in Sub-Saharan African Slums. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
 * **Gong, W.** Toward Climate-Responsive Campuses: A Digital Twin Framework for High-Resolution Heat Stress Forecasting and Planning. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Oral).
 * Zhang, K., **Gong, W.*** Built Environment Disparities in Post-Wildfire Recovery: Evidence from California Using Cross-View Imagery and Large Language Models. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Accepted). 
 * **Gong, W.** Forecasting Heat Stress with AI in Digital Twins. *2026 Texas A&M College of Architecture AI Symposium*, October 5–6, 2026, College Station, Texas, USA (Poster).
-* **Gong, W.** Hyperlocal PM₂.₅ Imputation from Sparse Sensors with Earth Embeddings and State Space-Enhanced Spatial Learning. *2026 International Symposium on Spatiotemporal Data Science*, August 7-8, 2026, Virginia Tech, Virginia, USA (Oral).
+* **Gong, W.** Hyperlocal PM2.5 Imputation from Sparse Sensors with Earth Embeddings and State Space-Enhanced Spatial Learning. *2026 International Symposium on Spatiotemporal Data Science*, August 7-8, 2026, Virginia Tech, Virginia, USA (Oral).
 * **Gong, W.**, Ye, X., Song, Y. Essential Infrastructure or Unavoidable Risk? Modeling Urban Park Visitation under Dual Climate and Crime Stressors with Large-Scale Mobility Data. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
 * Yang, Y., Zou, L., **Gong, W.**, Fu, K., Li, Z., Wang, S., Zhou, B., Cai, H., Tian, H. DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
 * **Gong, W.**, Ye, X., Wu, K., Jamonnak, S., Zhang, W., Yang, Y., Huang, X. Integrating Spatiotemporal Vision Transformer into Digital Twins for High-Resolution Heat Stress Forecasting in Campus Environments. *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA (Oral).
@@ -198,12 +199,15 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 * **Urban Planning and Urban Studies:** Journal of Planning Education and Research, Landscape and Urban Planning, Cities, Sustainable Cities and Society, Computational Urban Science, City and Environment Interactions, Sustainable Futures
 * **Environmental Science and Climate:** Environmental Impact Assessment Review, Urban Climate, Environmental Monitoring and Assessment, Physics and Chemistry of the Earth, Frontiers in Environmental Science
 * **Transportation:** Transportation Research Part C, Journal of Transport and Land Use, Transportation Planning and Technology
-* **Multidisciplinary:** Technology in Society, Scientific Reports, Frontiers in Psychology
+* **Multidisciplinary:** Technology in Society, Humanities and Social Sciences Communications, Scientific Reports, Frontiers in Psychology
 
 *Conference Organizations*
 <span id="services" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* Session Co-chair: Symposium on Human Dynamics Research: Extreme Weather, Human Responses, and Urban Resilience (I & Ⅱ). *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA.
-* Session Chair/Primary Organizer: Symposium on Human Dynamics Research: Urban Environmental Intelligence and Human-Climate Interactions (1 & 2). *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA.
+* **Co-Chair, Student Leadership:** 14th Symposium on Human Dynamics Research, *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA.
+* **Session Chair/Primary Organizer:** Symposium on Human Dynamics Research: Exposure, Adaptation, and Resilience to Climate Extremes and Environmental Hazards. *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA.
+* **Session Co-organizer:** Symposium on Human Dynamics Research: Advances in Dynamic Environmental Exposure, Mobility Patterns, and Health Outcomes in the Age of AI (1 & 2). *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA.
+* **Session Co-chair/Primary Organizer:** Symposium on Human Dynamics Research: Extreme Weather, Human Responses, and Urban Resilience (I & Ⅱ). *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA.
+* **Session Chair/Primary Organizer:** Symposium on Human Dynamics Research: Urban Environmental Intelligence and Human-Climate Interactions (1 & 2). *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA.
 
 *Professional Membership*
 <span id="services" style="display: block; margin-top: -100px; padding-top: 80px;"></span>

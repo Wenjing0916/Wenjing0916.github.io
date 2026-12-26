@@ -24,7 +24,7 @@ Edit up to three tags per paper inline, separated by |. Keep </ol> outside the c
 
   <div class="col-sm-9">
     {% include publication-tags.html tags="Earth Embeddings|Air Pollution" %}
-    <div class="title">Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning</div>
+    <div class="title"><a href="https://doi.org/10.1080/13658816.2026.2785417" target="_blank">Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning</a></div>
     <div class="author"><strong>Gong, W.</strong>, Wu, K., Huang, X., Yang, Y. & Ye, X.</div>
     <div class="periodical"><em>International Journal of Geographical Information Science</em>, Dec. 2026</div>
     <div class="pub-summary">Integrating spatial statistics, GeoAI, and Earth embeddings for high-resolution PM2.5 mapping from sparse and unevenly distributed sensor observations.</div>
