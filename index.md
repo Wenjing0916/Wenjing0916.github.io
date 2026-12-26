@@ -119,30 +119,6 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 {% include_relative _includes/projects.md %}
 
 
-## Presentations
-*Conferences*
-<span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* **Gong, W.**, Yang, Y., Huang, X., Ye, X., Wu, K. Hyperlocal PM2.5 Mapping with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA (Oral).
-* **Gong, W.** Hyperlocal PM2.5 Inference with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
-* **Gong, W.** Mapping Extreme Heat Exposure and Environmental Deprivation in Sub-Saharan African Slums. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
-* **Gong, W.** Toward Climate-Responsive Campuses: A Digital Twin Framework for High-Resolution Heat Stress Forecasting and Planning. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Oral).
-* Zhang, K., **Gong, W.*** Built Environment Disparities in Post-Wildfire Recovery: Evidence from California Using Cross-View Imagery and Large Language Models. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Accepted). 
-* **Gong, W.** Forecasting Heat Stress with AI in Digital Twins. *2026 Texas A&M College of Architecture AI Symposium*, October 5–6, 2026, College Station, Texas, USA (Poster).
-* **Gong, W.** Hyperlocal PM2.5 Imputation from Sparse Sensors with Earth Embeddings and State Space-Enhanced Spatial Learning. *2026 International Symposium on Spatiotemporal Data Science*, August 7-8, 2026, Virginia Tech, Virginia, USA (Oral).
-* **Gong, W.**, Ye, X., Song, Y. Essential Infrastructure or Unavoidable Risk? Modeling Urban Park Visitation under Dual Climate and Crime Stressors with Large-Scale Mobility Data. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
-* Yang, Y., Zou, L., **Gong, W.**, Fu, K., Li, Z., Wang, S., Zhou, B., Cai, H., Tian, H. DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
-* **Gong, W.**, Ye, X., Wu, K., Jamonnak, S., Zhang, W., Yang, Y., Huang, X. Integrating Spatiotemporal Vision Transformer into Digital Twins for High-Resolution Heat Stress Forecasting in Campus Environments. *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA (Oral).
-* **Gong, W.**, Wu, K., Yang, Y., Zhang, W., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. *2024 Texas Weather Conference*, November 9, 2024, College Station, Texas, USA (Oral).
-* **Gong, W.**, Yang, Y., Zhang, W., Wu, K., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. *College of Architecture's 26th Annual Showcase*, October 3, 2024, Texas A&M University, College Station, Texas, USA (Poster).
-* **Gong, W.** Simulating and Predicting Spatial-Temporal Human Outdoor Heat Exposure: A Case Study on a Texas Campus. *The 2024 Symposium on Spatiotemporal Data Science: GeoAI for Social Sciences*, July 24, 2024, Virtual (Accepted).
-
-*Workshops*
-<span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* Yang, Y., **Gong, W.**, Zhang, K. DisasterVLP: Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models. *Summer School on Cyberinfrastructure and Disaster Resilience*, August 15, 2025, Texas A&M University, College Station, USA (Oral).
-* Gu, J., **Gong, W.**, Zhang, X. Analysis of the Spatial Distribution of Express Courier Stations and Assessment of Site Selection Effectiveness. *DigitalFUTURES 12th Summer Workshops*, July 2, 2022, Virtual (Oral).
-* **Gong, W.**, Huang, H., Zhang, X. Undoing Sprawl: Urban Agriculture as a Social Innovation. *Resizing the Urban Form in the Era of “Negative Population Growth” Workshop*, December 9, 2019, Columbia University, New York City, USA (Oral).
-
-
 ## Awards & Honors
 <span id="awards" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
 * [2026] Second Place (Jury Vote), Graduate Poster Session, COA AI Symposium, TAMU, $250.
@@ -168,6 +144,7 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 * [2017]	Excellence Award, China Architectural Education/TSINGRUN Award Students’ Paper Competition.
 * [2016–2018]	Multiple national architecture and design competition awards (**11 times**)
 
+
 ## Teaching Experience
 **Texas A&M University**  
 *Guest Lecturer*
@@ -186,6 +163,30 @@ GPA: 90.5/100 (Rank: 1/60 each year)
 *Graduate Teaching Assistant*
 <span id="teaching" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
 * [Fall 2020] Design Studio III (Urban Planning)
+
+
+## Presentations
+*Conferences*
+<span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
+* **Gong, W.**, Yang, Y., Huang, X., Ye, X., Wu, K. Hyperlocal PM2.5 Mapping with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA (Oral).
+* **Gong, W.** Hyperlocal PM2.5 Inference with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
+* **Gong, W.** Mapping Extreme Heat Exposure and Environmental Deprivation in Sub-Saharan African Slums. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
+* **Gong, W.** Toward Climate-Responsive Campuses: A Digital Twin Framework for High-Resolution Heat Stress Forecasting and Planning. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Oral).
+* Zhang, K., **Gong, W.*** Built Environment Disparities in Post-Wildfire Recovery: Evidence from California Using Cross-View Imagery and Large Language Models. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Accepted). 
+* **Gong, W.** Forecasting Heat Stress with AI in Digital Twins. *2026 Texas A&M College of Architecture AI Symposium*, October 5–6, 2026, College Station, Texas, USA (Poster).
+* **Gong, W.** Hyperlocal PM2.5 Imputation from Sparse Sensors with Earth Embeddings and State Space-Enhanced Spatial Learning. *2026 International Symposium on Spatiotemporal Data Science*, August 7-8, 2026, Virginia Tech, Virginia, USA (Oral).
+* **Gong, W.**, Ye, X., Song, Y. Essential Infrastructure or Unavoidable Risk? Modeling Urban Park Visitation under Dual Climate and Crime Stressors with Large-Scale Mobility Data. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
+* Yang, Y., Zou, L., **Gong, W.**, Fu, K., Li, Z., Wang, S., Zhou, B., Cai, H., Tian, H. DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
+* **Gong, W.**, Ye, X., Wu, K., Jamonnak, S., Zhang, W., Yang, Y., Huang, X. Integrating Spatiotemporal Vision Transformer into Digital Twins for High-Resolution Heat Stress Forecasting in Campus Environments. *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA (Oral).
+* **Gong, W.**, Wu, K., Yang, Y., Zhang, W., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. *2024 Texas Weather Conference*, November 9, 2024, College Station, Texas, USA (Oral).
+* **Gong, W.**, Yang, Y., Zhang, W., Wu, K., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. *College of Architecture's 26th Annual Showcase*, October 3, 2024, Texas A&M University, College Station, Texas, USA (Poster).
+* **Gong, W.** Simulating and Predicting Spatial-Temporal Human Outdoor Heat Exposure: A Case Study on a Texas Campus. *The 2024 Symposium on Spatiotemporal Data Science: GeoAI for Social Sciences*, July 24, 2024, Virtual (Accepted).
+
+*Workshops*
+<span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
+* Yang, Y., **Gong, W.**, Zhang, K. DisasterVLP: Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models. *Summer School on Cyberinfrastructure and Disaster Resilience*, August 15, 2025, Texas A&M University, College Station, USA (Oral).
+* Gu, J., **Gong, W.**, Zhang, X. Analysis of the Spatial Distribution of Express Courier Stations and Assessment of Site Selection Effectiveness. *DigitalFUTURES 12th Summer Workshops*, July 2, 2022, Virtual (Oral).
+* **Gong, W.**, Huang, H., Zhang, X. Undoing Sprawl: Urban Agriculture as a Social Innovation. *Resizing the Urban Form in the Era of “Negative Population Growth” Workshop*, December 9, 2019, Columbia University, New York City, USA (Oral).
 
 
 ## Services
