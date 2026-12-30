@@ -93,7 +93,8 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
   <article class="cv-row study">
     <span class="date">2019</span>
     <div>
-      <h3>Columbia University <span class="place">New York, USA</span></h3>
+      <!-- Intentionally omit href so iOS skips automatic map linking. -->
+      <h3><a>Columbia University <span class="place">New York, USA</span></a></h3>
       <p><b>Visiting Student</b>, Graduate School of Architecture, Planning and Preservation</p>
     </div>
   </article>
