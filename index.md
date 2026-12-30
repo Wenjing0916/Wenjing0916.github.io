@@ -403,17 +403,17 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
       </details>
       <details open>
         <summary>Urban Planning and Urban Studies</summary>
-        <p>Journal of Planning Education and Research · Landscape and Urban Planning · Cities · Sustainable Cities and Society · Computational Urban Science · City and Environment Interactions · Sustainable Futures</p>
+        <p>Journal of Planning Education and Research · Environment and Planning B · Landscape and Urban Planning · Cities · Sustainable Cities and Society · Computational Urban Science · City and Environment Interactions · Sustainable Futures</p>
       </details>
-      <details>
+      <details open>
         <summary>Environmental Science and Climate</summary>
         <p>Environmental Impact Assessment Review · Urban Climate · Environmental Monitoring and Assessment · Physics and Chemistry of the Earth · Frontiers in Environmental Science</p>
       </details>
-      <details>
+      <details open>
         <summary>Transportation</summary>
         <p>Transportation Research Part C · Journal of Transport and Land Use · Transportation Planning and Technology</p>
       </details>
-      <details>
+      <details open>
         <summary>Multidisciplinary</summary>
         <p>Technology in Society · Humanities and Social Sciences Communications · Scientific Reports · Frontiers in Psychology</p>
       </details>
