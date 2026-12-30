@@ -1,0 +1,451 @@
+/* Shared layout from Education through Media Coverage */
+.academic-heading {
+  scroll-margin-top: 80px;
+  text-wrap: balance;
+}
+
+.academic-heading:target::before {
+  content: none;
+}
+
+.academic {
+  --col: 111px;
+  --gutter: 20px;
+  --muted: #695e60;
+  --rule: #e7dfdd;
+  --edge: #e9d8d6;
+  color: #50494a;
+  line-height: 1.32;
+  overflow-wrap: break-word;
+}
+
+.academic .cv-row {
+  display: grid;
+  grid-template-columns: var(--col) minmax(0, 1fr);
+  column-gap: var(--gutter);
+  align-items: baseline;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.academic > .cv-row:first-child {
+  padding-top: 0;
+}
+
+.academic > .cv-row:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.academic h3,
+.academic h4 {
+  margin: 0;
+  color: var(--global-theme-color);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: pretty;
+}
+
+.academic p {
+  margin: 4px 0 0;
+  text-wrap: pretty;
+}
+
+.academic :is(.date, .code, .term, .venue, .fine, .place, .when, .topic, .campus, .amount),
+.academic.press p,
+.academic .recent-awards em,
+.academic .course-name em {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 400;
+  font-variant-numeric: lining-nums;
+  line-height: 1.3;
+}
+
+.academic :is(.date, .code) {
+  font-weight: 500;
+}
+
+.academic summary {
+  display: list-item;
+  width: fit-content;
+  cursor: pointer;
+  padding: 7px 0;
+  font-weight: 500;
+  color: var(--global-theme-color);
+}
+
+.academic summary::marker,
+.academic .archive li::marker {
+  color: var(--global-theme-color);
+}
+
+.academic summary:hover,
+.academic.press a:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.academic .more-publications summary {
+  padding: 11px 0;
+  font-weight: 600;
+}
+
+.academic .archive {
+  margin-left: calc(var(--col) + var(--gutter));
+  font-size: 15.5px;
+}
+
+.academic .archive ul {
+  margin: 8px 0 15px;
+  padding-left: 17px;
+}
+
+.academic .archive li + li {
+  margin-top: 10px;
+}
+
+/* Education and employment */
+.academic .place {
+  font-style: italic;
+}
+
+.academic .place::before {
+  content: "·";
+  padding: 0 6px 0 3px;
+}
+
+.academic .study b {
+  color: #222;
+  font-weight: 500;
+}
+
+.academic .advisors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 16px;
+}
+
+.academic .coursework,
+.academic .review h3 + details {
+  margin-top: 6px;
+}
+
+.academic .coursework dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 4px 14px;
+  margin: 4px 0 6px 15px;
+  font-size: 15px;
+}
+
+.academic .coursework dt {
+  color: var(--muted);
+  font-weight: 400;
+  font-variant-numeric: lining-nums;
+}
+
+.academic .coursework dd {
+  margin: 0;
+}
+
+/* Awards */
+.academic .prizes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 5px;
+}
+
+.academic .prize {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border-radius: 9px;
+  background: #fbf5f4;
+  border: 1px solid var(--edge);
+}
+
+.academic .prize-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--global-theme-color);
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  font-variant-numeric: lining-nums;
+}
+
+.academic .prize svg {
+  width: 27px;
+  height: 27px;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.academic .prize h3 {
+  font-size: 19px;
+  line-height: 1.12;
+  margin-bottom: 6px;
+}
+
+.academic .prize p {
+  font-size: 15.5px;
+  line-height: 1.2;
+  text-wrap: pretty;
+}
+
+.academic .prize em {
+  display: block;
+  margin-top: auto;
+  padding-top: 12px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.15;
+}
+
+.academic .recent-awards,
+.academic .societies {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.academic .recent-awards li,
+.academic .societies li {
+  padding: 10px 0;
+  text-wrap: pretty;
+}
+
+.academic .recent-awards b {
+  font-size: 16.5px;
+  font-weight: 500;
+  color: #222;
+}
+
+.academic .amount {
+  white-space: nowrap;
+}
+
+/* Teaching */
+.academic .position {
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+.academic .course + .position {
+  margin-top: 24px;
+}
+
+.academic .campus {
+  margin: 0;
+  font-style: italic;
+}
+
+.academic .course + .campus {
+  margin-top: 16px;
+}
+
+.academic .course-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.academic .course-name {
+  color: #222;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.24;
+  text-wrap: pretty;
+}
+
+.academic .topic {
+  font-style: italic;
+  text-wrap: balance;
+}
+
+/* Presentations and conference service */
+.academic .venue {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  border-right: 1px solid var(--edge);
+  padding-right: 2px;
+}
+
+.academic .venue b {
+  color: var(--global-theme-color);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  line-height: 1.2;
+}
+
+.academic .authors {
+  font-size: 15.5px;
+}
+
+.academic .kind {
+  display: inline-block;
+  margin-left: 3px;
+  padding: 1px 9px 2px;
+  font-size: 14px;
+  line-height: 1.1;
+  color: var(--global-theme-color);
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: #fbf5f4;
+}
+
+/* Services and media */
+.academic .sub {
+  margin: 22px 0 7px;
+  font-size: 19px;
+  color: #222;
+}
+
+.academic .review summary {
+  color: #222;
+}
+
+.academic .review p {
+  font-size: 15.5px;
+  line-height: 1.4;
+  margin: 0 0 9px 15px;
+}
+
+.academic .meeting p + h4 {
+  margin-top: 14px;
+}
+
+.academic .societies .date {
+  color: var(--global-theme-color);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.academic.press a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.academic.press h3 span {
+  font-size: 15px;
+}
+
+@media (pointer: coarse) {
+  .academic summary {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 11px 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .academic .cv-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+
+  .academic .cv-row :is(h3, h4) {
+    font-size: 17px;
+  }
+
+  .academic .place,
+  .academic .term {
+    display: block;
+    margin-top: 2px;
+  }
+
+  .academic .place::before,
+  .academic .code br,
+  .academic .prize p br {
+    display: none;
+  }
+
+  .academic .archive {
+    margin-left: 0;
+  }
+
+  .academic .advisors {
+    display: grid;
+    gap: 3px;
+  }
+
+  .academic .coursework dl {
+    gap: 6px 8px;
+    margin-left: 0;
+  }
+
+  .academic .prizes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .academic .prize {
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr);
+    gap: 3px 12px;
+    padding: 12px;
+  }
+
+  .academic .prize-heading {
+    grid-row: 1 / 4;
+    flex-direction: column;
+    gap: 4px;
+    margin: auto 0;
+    font-size: 14px;
+  }
+
+  .academic .prize h3 {
+    margin: 0;
+  }
+
+  .academic .prize p br + span::before {
+    content: " · ";
+  }
+
+  .academic .prize em {
+    padding: 0;
+  }
+
+  .academic .position {
+    font-size: 20px;
+  }
+
+  .academic .course-main {
+    display: block;
+  }
+
+  .academic .venue {
+    flex-direction: row;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 9px;
+    border: 0;
+    padding: 0;
+  }
+
+  .academic .venue b {
+    font-size: 17px;
+  }
+
+  .academic .venue time {
+    border-left: 1px solid var(--edge);
+    padding-left: 9px;
+  }
+
+  .academic .societies .cv-row {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 10px;
+  }
+}

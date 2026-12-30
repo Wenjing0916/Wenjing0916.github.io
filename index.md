@@ -7,18 +7,6 @@ layout: homepage
     margin-top: 40px; /* 增加二级标题**的上边距 */
   }
 
-  .entry {
-    margin: 0;
-  }
-
-  .entry > p {
-    margin: 0;
-  }
-
-  .entry + .entry {
-    margin-top: 10px;
-  }
-
 </style>
 
 
@@ -71,158 +59,419 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 {% include_relative _includes/projects.md %}
 
 
-## Education
-<span id="education" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-<div class="entry">
-<strong>[2024–pres.] Ph.D. Student, Urban and Regional Science (Urban Analytics & GeoAI)</strong><br>
-<strong>Graduate Certificate in Geographic Information Science (Department of Geography)</strong><br>
-<strong style="color:#500000">Texas A&M University, College Station, USA</strong><br>
-Chair: Dr. Lingqian (Ivy) Hu, Co-Chair: Dr. Xinyue Ye, Committee members: Dr. Galen Newman and Dr. Lei Zou<br>
-Selected Quantitative Coursework: GEOG660 Applications in GIS; GEOG665 GIS Modelling; GEOG678 WebGIS; STAT647 Spatial Statistics; CSCE689 SPTP: Generative AI; CSCE689 SPTP: Graph ML<br>
+<h2 id="education" class="academic-heading">Education</h2>
+<div class="academic education-list">
+  <article class="cv-row study">
+    <span class="date">2024–Present</span>
+    <div>
+      <h3>Texas A&amp;M University <span class="place">College Station, USA</span></h3>
+      <p><b>Ph.D. Student, Urban and Regional Science</b> (Urban Analytics &amp; GeoAI)</p>
+      <p class="certificate">Graduate Certificate in Geographic Information Science <span class="fine">· Department of Geography</span></p>
+      <p class="advisors fine"><span>Chair · Dr. Lingqian (Ivy) Hu</span> <span>Co-Chair · Dr. Xinyue Ye</span></p>
+      <p class="fine">Committee members · Dr. Galen Newman and Dr. Lei Zou</p>
+      <details class="coursework">
+        <summary>Selected Quantitative Coursework</summary>
+        <dl>
+          <dt>GEOG 660</dt><dd>Applications in GIS</dd>
+          <dt>GEOG 665</dt><dd>GIS Modelling</dd>
+          <dt>GEOG 678</dt><dd>WebGIS</dd>
+          <dt>STAT 647</dt><dd>Spatial Statistics</dd>
+          <dt>CSCE 689</dt><dd>SPTP: Generative AI</dd>
+          <dt>CSCE 689</dt><dd>SPTP: Graph ML</dd>
+        </dl>
+      </details>
+    </div>
+  </article>
+  <article class="cv-row study">
+    <span class="date">2019–2022</span>
+    <div>
+      <h3>Tongji University <span class="place">Shanghai, China</span></h3>
+      <p><b>M.E., Architecture</b> (Urban Study)</p>
+      <p class="fine">GPA 88.5/100 · Admitted through the exam-free recommendation program</p>
+    </div>
+  </article>
+  <article class="cv-row study">
+    <span class="date">2019</span>
+    <div>
+      <h3>Columbia University <span class="place">New York, USA</span></h3>
+      <p><b>Visiting Student</b>, Graduate School of Architecture, Planning and Preservation</p>
+    </div>
+  </article>
+  <article class="cv-row study">
+    <span class="date">2014–2019</span>
+    <div>
+      <h3>Shandong University of Science &amp; Technology <span class="place">Qingdao, China</span></h3>
+      <p><b>B.E., Architecture</b></p>
+      <p class="fine">GPA 90.5/100 · Ranked 1st out of 60 each year</p>
+    </div>
+  </article>
 </div>
-<div class="entry">
-<strong>[2019–2022] M.E., Architecture (Urban Study)</strong><br>
-<strong style="color:#500000">Tongji University, Shanghai, China</strong><br>
-GPA: 88.5/100 (Entrance through the exam-free recommendation program)
+
+
+<h2 id="employment" class="academic-heading">Academic &amp; Professional Experience</h2>
+<div class="academic employment-list">
+  <article class="cv-row job">
+    <span class="date">2025–Present</span>
+    <div>
+      <h3>Graduate Teaching Assistant</h3>
+      <p>Texas A&amp;M University <span class="place">College Station, USA</span></p>
+    </div>
+  </article>
+  <article class="cv-row job">
+    <span class="date">2025–2026</span>
+    <div>
+      <h3>Student Ambassador</h3>
+      <p>Texas A&amp;M Institute of Data Science <span class="place">College Station, USA</span></p>
+    </div>
+  </article>
+  <article class="cv-row job">
+    <span class="date">2025–2026</span>
+    <div>
+      <h3>Student Fellow</h3>
+      <p>Telehealth Institute, Texas A&amp;M University <span class="place">College Station, USA</span></p>
+    </div>
+  </article>
+  <article class="cv-row job">
+    <span class="date">2024–2025</span>
+    <div>
+      <h3>Graduate Research Assistant</h3>
+      <p>Center for Geospatial Sciences, Applications and Technology, Texas A&amp;M University <span class="place">College Station, USA</span></p>
+    </div>
+  </article>
+  <article class="cv-row job">
+    <span class="date">2022–2024</span>
+    <div>
+      <h3>Designer and Planner</h3>
+      <p>Architecture Design &amp; Research Institute of Tongji University <span class="place">Shanghai, China</span></p>
+    </div>
+  </article>
 </div>
-<div class="entry">
-<strong>[2019] Visiting Student, Graduate School of Architecture, Planning and Preservation</strong><br>
-<strong style="color:#500000">Columbia University, New York, USA</strong>
+
+
+<h2 id="awards" class="academic-heading">Awards &amp; Honors</h2>
+<div class="academic awards-list">
+  <div class="prizes">
+    <article class="prize">
+      <div class="prize-heading">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M7 4h14v5c0 5-3 9-7 9s-7-4-7-9zM7 6H3c0 6 2 8 6 8m12-8h4c0 6-2 8-6 8M14 18v4m-5 3h10l-1-3h-8z"/><path d="m14 7 1 2 2 .3-1.5 1.5.3 2.2-1.8-1-1.8 1 .3-2.2L11 9.3l2-.3z" stroke-width="1"/></svg>
+        <time>2026</time>
+      </div>
+      <h3>Second Place</h3>
+      <p>Graduate Poster Session<br><span>Jury Vote</span></p>
+      <em>COA AI Symposium · TAMU · $250</em>
+    </article>
+    <article class="prize">
+      <div class="prize-heading">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="8" width="22" height="16" rx="3"/><path d="M10 8V5q0-2 2-2h4q2 0 2 2v3M8 8v16M20 8v16M7 24v2m14-2v2M11 14h6v4h-6z"/></svg>
+        <time>2026</time>
+      </div>
+      <h3>EPBG Travel Grant</h3>
+      <p>Environmental Perception and Behavior Geography</p>
+      <em>AAG Annual Meeting · $150</em>
+    </article>
+    <article class="prize">
+      <div class="prize-heading">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="m2 10 12-6 12 6-12 6zM6 12v7q8 6 16 0v-7m3 0v7m-1 3 1-3 1 3"/><path d="M14 10l11 1"/></svg>
+        <time>2026</time>
+      </div>
+      <h3>IGIF Scholarship</h3>
+      <p>International Geographic Information Fund</p>
+      <em>AAG Annual Meeting · $1,200</em>
+    </article>
+  </div>
+  <ul class="recent-awards">
+    <li class="cv-row"><time class="date">2026</time><div><b>Applied Geography Specialty Group Annual Meeting Award</b> · <em>AAG</em> <span class="amount">· $202</span></div></li>
+    <li class="cv-row"><time class="date">2026</time><div><b>Second Place, GISSG Student Honors Paper Competition</b> · <em>AAG, Third Author</em></div></li>
+    <li class="cv-row"><time class="date">2026</time><div><b>GeoAgent4Disaster</b> · <em>2025–2026 NSF I-GUIDE Spatial AI Challenge, Accepted Project</em></div></li>
+    <li class="cv-row"><time class="date">2026</time><div><b>Travel Grant</b> · <em>LAUP Department, TAMU</em> <span class="amount">· $600</span></div></li>
+    <li class="cv-row"><time class="date">2025</time><div><b>Summer School on Cyberinfrastructure and Disaster Resilience Travel Grant</b> · <em>TAMU, NSF</em> <span class="amount">· $200</span></div></li>
+    <li class="cv-row"><time class="date">2025</time><div><b>First Place, Ashok K. Dutt Award for Best Graduate Student Paper</b> · <em>AAG, Regional Development and Planning Specialty Group</em> <span class="amount">· $200</span></div></li>
+    <li class="cv-row"><time class="date">2025</time><div><b>UCGIS I-GUIDE Community Champions</b> · <em>2024–2025, Student Lead, PI: Dr. Xinyue Ye</em> <span class="amount">· $3,000</span></div></li>
+    <li class="cv-row"><time class="date">2025</time><div><b>NVIDIA Support for Short-Term Compute Needs</b> · <em>Using digital twins and transformer networks to model &amp; mitigate human heat stress</em></div></li>
+    <li class="cv-row"><time class="date">2025</time><div><b>Student Ambassador Scholarship</b> · <em>TAMIDS, Domain Data Science Track</em> <span class="amount">· $2,000</span></div></li>
+    <li class="cv-row"><time class="date">2025</time><div><b>Travel Grant</b> · <em>LAUP Department, TAMU</em> <span class="amount">· $600</span></div></li>
+  </ul>
+  <details class="more-publications">
+    <summary>
+      <span class="more">Explore earlier awards &amp; honors</span><span class="less">Show less</span>
+    </summary>
+    <div class="archive">
+      <ul>
+        <li>[2019–2022] Academic Scholarship covering all tuition fees, TJU.</li>
+        <li>[2014–2019] First-class Scholarships in academic performance (5%, <strong>8 times</strong>), SDUST.</li>
+        <li>[2014–2019] First-class Corporate Scholarships (5%, <strong>2 times</strong>), SDUST.</li>
+        <li>[2014–2019] "Outstanding Student Pioneer" (5%, <strong>3 times</strong>), SDUST.</li>
+        <li>[2019] "Outstanding Graduate" of Shandong Province (5%).</li>
+        <li>[2019] "Outstanding Student" in Science, Technology, and Innovation (5%), SDUST.</li>
+        <li>[2018] National Best Leader Award, National Green Building Design Competition.</li>
+        <li>[2017] Excellence Award, China Architectural Education/TSINGRUN Award Students’ Paper Competition.</li>
+        <li>[2016–2018] Multiple national architecture and design competition awards (<strong>11 times</strong>)</li>
+      </ul>
+    </div>
+  </details>
 </div>
-<div class="entry">
-<strong>[2014–2019] B.E., Architecture</strong><br>
-<strong style="color:#500000">Shandong University of Science & Technology, Qingdao, China</strong><br>
-GPA: 90.5/100 (Rank: 1/60 each year)
+
+
+<h2 id="teaching" class="academic-heading">Teaching Experience</h2>
+<div class="academic teaching-list">
+  <h3 class="position">Guest Lecturer</h3>
+  <p class="campus">Texas A&amp;M University</p>
+  <article class="cv-row course lecture">
+    <span class="code">PLAN 625<br> URPN 325</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">GIS in Landscape and Urban Planning</span>
+        <span class="term">Fall 2026</span>
+      </div>
+      <p class="topic">3D Tools in ArcGIS Pro: Mapping, Measuring, and Modeling the Vertical City</p>
+    </div>
+  </article>
+  <article class="cv-row course lecture">
+    <span class="code">PLAN 626<br> URPN 326</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">Advanced GIS</span>
+        <span class="term">Fall 2026</span>
+      </div>
+      <p class="topic">Demographic Analysis: Acquisition, Modeling, and Analysis of Census Data With R</p>
+    </div>
+  </article>
+  <h3 class="position">Graduate Teaching Assistant (GTA)</h3>
+  <p class="campus">Texas A&amp;M University</p>
+  <article class="cv-row course">
+    <span class="code">PLAN 626<br> URPN 326</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">Advanced GIS</span>
+        <span class="term">Fall 2026 · Spring 2026 · Fall 2025</span>
+      </div>
+    </div>
+  </article>
+  <article class="cv-row course">
+    <span class="code">PLAN 625<br> URPN 325</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">GIS in Landscape and Urban Planning <em>(Online)</em></span>
+        <span class="term">Fall 2026</span>
+      </div>
+    </div>
+  </article>
+  <article class="cv-row course">
+    <span class="code">PLAN 625<br> URPN 325</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">Introduction to GIS <em>(Online)</em></span>
+        <span class="term">Spring 2026 · Fall 2025</span>
+      </div>
+    </div>
+  </article>
+  <article class="cv-row course">
+    <span class="code">PLAN 625<br> URPN 325</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">Introduction to GIS</span>
+        <span class="term">Spring 2026</span>
+      </div>
+    </div>
+  </article>
+  <p class="campus">Tongji University</p>
+  <article class="cv-row course">
+    <span class="code">Studio III</span>
+    <div>
+      <div class="course-main">
+        <span class="course-name">Design Studio III (Urban Planning)</span>
+        <span class="term">Fall 2020</span>
+      </div>
+    </div>
+  </article>
 </div>
 
 
-## Academic & Professional Experience
-<span id="employment" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-<div class="entry">
-<strong>[2025–pres] Graduate Teaching Assistant</strong><br>
-<strong style="color:#500000">Texas A&M University, College Station, USA</strong>
+<h2 id="presentations" class="academic-heading">Presentations</h2>
+<div class="academic presentations-list">
+  <article class="cv-row talk">
+    <span class="venue"><b>AAG</b> <time>2027</time></span>
+    <div>
+      <h3>Hyperlocal PM₂.₅ Mapping with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment</h3>
+      <p class="authors"><strong>Gong, W.</strong>, Yang, Y., Huang, X., Ye, X., Wu, K.</p>
+      <p class="when"><em>Annual Meeting of American Association of Geographers</em>, February 8–12, 2027, New York City, New York, USA <span class="kind">Oral</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>AGU</b> <time>2026</time></span>
+    <div>
+      <h3>Hyperlocal PM₂.₅ Inference with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment</h3>
+      <p class="authors"><strong>Gong, W.</strong></p>
+      <p class="when"><em>American Geophysical Union</em>, December 7–11, 2026, San Francisco, California, USA <span class="kind">Poster</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>AGU</b> <time>2026</time></span>
+    <div>
+      <h3>Mapping Extreme Heat Exposure and Environmental Deprivation in Sub-Saharan African Slums</h3>
+      <p class="authors"><strong>Gong, W.</strong></p>
+      <p class="when"><em>American Geophysical Union</em>, December 7–11, 2026, San Francisco, California, USA <span class="kind">Poster</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>ACSP</b> <time>2026</time></span>
+    <div>
+      <h3>Toward Climate-Responsive Campuses: A Digital Twin Framework for High-Resolution Heat Stress Forecasting and Planning</h3>
+      <p class="authors"><strong>Gong, W.</strong></p>
+      <p class="when"><em>Association of Collegiate Schools of Planning</em>, October 8–10, 2026, Pittsburgh, Pennsylvania, USA <span class="kind">Oral</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>ACSP</b> <time>2026</time></span>
+    <div>
+      <h3>Built Environment Disparities in Post-Wildfire Recovery: Evidence from California Using Cross-View Imagery and Large Language Models</h3>
+      <p class="authors">Zhang, K., <strong>Gong, W.</strong>*</p>
+      <p class="when"><em>Association of Collegiate Schools of Planning</em>, October 8–10, 2026, Pittsburgh, Pennsylvania, USA <span class="kind">Accepted</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>TAMU</b> <time>2026</time></span>
+    <div>
+      <h3>Forecasting Heat Stress with AI in Digital Twins</h3>
+      <p class="authors"><strong>Gong, W.</strong></p>
+      <p class="when"><em>Texas A&amp;M College of Architecture AI Symposium</em>, October 5–6, 2026, College Station, Texas, USA <span class="kind">Poster</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>STDS</b> <time>2026</time></span>
+    <div>
+      <h3>Hyperlocal PM₂.₅ Imputation from Sparse Sensors with Earth Embeddings and State Space-Enhanced Spatial Learning</h3>
+      <p class="authors"><strong>Gong, W.</strong></p>
+      <p class="when"><em>International Symposium on Spatiotemporal Data Science</em>, August 7–8, 2026, Virginia Tech, Virginia, USA <span class="kind">Oral</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>AAG</b> <time>2026</time></span>
+    <div>
+      <h3>Essential Infrastructure or Unavoidable Risk? Modeling Urban Park Visitation under Dual Climate and Crime Stressors with Large-Scale Mobility Data</h3>
+      <p class="authors"><strong>Gong, W.</strong>, Ye, X., Song, Y.</p>
+      <p class="when"><em>Annual Meeting of American Association of Geographers</em>, March 17–21, 2026, San Francisco, California, USA <span class="kind">Oral</span></p>
+    </div>
+  </article>
+  <article class="cv-row talk">
+    <span class="venue"><b>AAG</b> <time>2026</time></span>
+    <div>
+      <h3>DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery</h3>
+      <p class="authors">Yang, Y., Zou, L., <strong>Gong, W.</strong>, Fu, K., Li, Z., Wang, S., Zhou, B., Cai, H., Tian, H.</p>
+      <p class="when"><em>Annual Meeting of American Association of Geographers</em>, March 17–21, 2026, San Francisco, California, USA <span class="kind">Oral</span></p>
+    </div>
+  </article>
+  <details class="more-publications">
+    <summary>
+      <span class="more">Explore earlier presentations</span><span class="less">Show less</span>
+    </summary>
+    <div class="archive">
+      <h3>Conferences</h3>
+      <ul>
+        <li><strong>Gong, W.</strong>, Ye, X., Wu, K., Jamonnak, S., Zhang, W., Yang, Y., Huang, X. Integrating Spatiotemporal Vision Transformer into Digital Twins for High-Resolution Heat Stress Forecasting in Campus Environments. <em>2025 Annual Meeting of American Association of Geographers</em>, March 24-28, 2025, Detroit, Michigan, USA (Oral).</li>
+        <li><strong>Gong, W.</strong>, Wu, K., Yang, Y., Zhang, W., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. <em>2024 Texas Weather Conference</em>, November 9, 2024, College Station, Texas, USA (Oral).</li>
+        <li><strong>Gong, W.</strong>, Yang, Y., Zhang, W., Wu, K., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. <em>College of Architecture's 26th Annual Showcase</em>, October 3, 2024, Texas A&amp;M University, College Station, Texas, USA (Poster).</li>
+        <li><strong>Gong, W.</strong> Simulating and Predicting Spatial-Temporal Human Outdoor Heat Exposure: A Case Study on a Texas Campus. <em>The 2024 Symposium on Spatiotemporal Data Science: GeoAI for Social Sciences</em>, July 24, 2024, Virtual (Accepted).</li>
+      </ul>
+      <h3>Workshops</h3>
+      <ul>
+        <li>Yang, Y., <strong>Gong, W.</strong>, Zhang, K. DisasterVLP: Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models. <em>Summer School on Cyberinfrastructure and Disaster Resilience</em>, August 15, 2025, Texas A&amp;M University, College Station, USA (Oral).</li>
+        <li>Gu, J., <strong>Gong, W.</strong>, Zhang, X. Analysis of the Spatial Distribution of Express Courier Stations and Assessment of Site Selection Effectiveness. <em>DigitalFUTURES 12th Summer Workshops</em>, July 2, 2022, Virtual (Oral).</li>
+        <li><strong>Gong, W.</strong>, Huang, H., Zhang, X. Undoing Sprawl: Urban Agriculture as a Social Innovation. <em>Resizing the Urban Form in the Era of “Negative Population Growth” Workshop</em>, December 9, 2019, Columbia University, New York City, USA (Oral).</li>
+      </ul>
+    </div>
+  </details>
 </div>
-<div class="entry">
-<strong>[2025–2026] Student Ambassador</strong><br>
-<strong style="color:#500000">Texas A&M Institute of Data Science, College Station, USA</strong>
+
+
+<h2 id="services" class="academic-heading">Services</h2>
+<div class="academic services-list">
+  <article class="cv-row">
+    <span class="date">Editorial Board</span>
+    <div>
+      <h3>Managing Editor</h3>
+      <p><em>Computational Urban Science</em></p>
+    </div>
+  </article>
+  <article class="cv-row review">
+    <span class="date">Peer Review</span>
+    <div>
+      <h3>Invited Reviewer</h3>
+      <details open>
+        <summary>GIScience and Geography</summary>
+        <p>International Journal of Geographical Information Science · Transactions in GIS · Journal of Transport Geography · Applied Geography · Journal of Geovisualization and Spatial Analysis · Geocarto International · Applied Spatial Analysis and Policy</p>
+      </details>
+      <details open>
+        <summary>Urban Planning and Urban Studies</summary>
+        <p>Journal of Planning Education and Research · Landscape and Urban Planning · Cities · Sustainable Cities and Society · Computational Urban Science · City and Environment Interactions · Sustainable Futures</p>
+      </details>
+      <details>
+        <summary>Environmental Science and Climate</summary>
+        <p>Environmental Impact Assessment Review · Urban Climate · Environmental Monitoring and Assessment · Physics and Chemistry of the Earth · Frontiers in Environmental Science</p>
+      </details>
+      <details>
+        <summary>Transportation</summary>
+        <p>Transportation Research Part C · Journal of Transport and Land Use · Transportation Planning and Technology</p>
+      </details>
+      <details>
+        <summary>Multidisciplinary</summary>
+        <p>Technology in Society · Humanities and Social Sciences Communications · Scientific Reports · Frontiers in Psychology</p>
+      </details>
+    </div>
+  </article>
+  <h3 class="sub">Conference Organization</h3>
+  <article class="cv-row meeting">
+    <div class="venue"><b>AAG</b> <time>2027</time> <span>New York City</span> <span>Feb. 8–12</span></div>
+    <div>
+      <h4>Co-Chair, Student Leadership</h4>
+      <p>14th Symposium on Human Dynamics Research</p>
+      <h4>Session Chair &amp; Primary Organizer</h4>
+      <p>Symposium on Human Dynamics Research: Exposure, Adaptation, and Resilience to Climate Extremes and Environmental Hazards</p>
+      <h4>Session Co-organizer</h4>
+      <p>Symposium on Human Dynamics Research: Advances in Dynamic Environmental Exposure, Mobility Patterns, and Health Outcomes in the Age of AI (1 &amp; 2)</p>
+    </div>
+  </article>
+  <article class="cv-row meeting">
+    <div class="venue"><b>AAG</b> <time>2026</time> <span>San Francisco</span> <span>Mar. 17–21</span></div>
+    <div>
+      <h4>Session Co-chair &amp; Primary Organizer</h4>
+      <p>Symposium on Human Dynamics Research: Extreme Weather, Human Responses, and Urban Resilience (I &amp; II)</p>
+    </div>
+  </article>
+  <article class="cv-row meeting">
+    <div class="venue"><b>AAG</b> <time>2025</time> <span>Detroit</span> <span>Mar. 24–28</span></div>
+    <div>
+      <h4>Session Chair &amp; Primary Organizer</h4>
+      <p>Symposium on Human Dynamics Research: Urban Environmental Intelligence and Human-Climate Interactions (1 &amp; 2)</p>
+    </div>
+  </article>
+  <h3 class="sub">Professional Memberships</h3>
+  <ul class="societies">
+    <li class="cv-row"><b class="date">AAG</b><span>American Association of Geographers</span></li>
+    <li class="cv-row"><b class="date">ACSP</b><span>Association of Collegiate Schools of Planning</span></li>
+    <li class="cv-row"><b class="date">AGU</b><span>American Geophysical Union</span></li>
+    <li class="cv-row"><b class="date">APA</b><span>American Planning Association</span></li>
+  </ul>
 </div>
-<div class="entry">
-<strong>[2025–2026] Student Fellow</strong><br>
-<strong style="color:#500000">Telehealth Institute, Texas A&M University, College Station, USA</strong>
+
+
+<h2 id="media" class="academic-heading">Media Coverage</h2>
+<div class="academic press">
+  <a class="cv-row" href="https://tamids.tamu.edu/2025/07/18/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener noreferrer">
+    <time class="date" datetime="2025-07">July 2025</time>
+    <div>
+      <h3>TAMIDS Announces 2025–2026 Cohort of Student Ambassadors <span aria-hidden="true">↗</span></h3>
+      <p><em>Texas A&amp;M Institute of Data Science</em></p>
+    </div>
+  </a>
+  <a class="cv-row" href="https://engineering.tamu.edu/news/2024/09/throwing-shade-at-heatwaves.html" target="_blank" rel="noopener noreferrer">
+    <time class="date" datetime="2024-09">Sept. 2024</time>
+    <div>
+      <h3>Throwing Shade at Heatwaves: Tracking campus “hot spots” could help students stay cool in the Texas heat <span aria-hidden="true">↗</span></h3>
+      <p><em>Texas A&amp;M Engineering</em></p>
+    </div>
+  </a>
 </div>
-<div class="entry">
-<strong>[2024–2025] Graduate Research Assistant</strong><br>
-<strong style="color:#500000">Center for Geospatial Sciences, Applications and Technology, Texas A&M University, College Station, USA</strong>
-</div>
-<div class="entry">
-<strong>[2022–2024] Designer and Planner</strong><br>
-<strong style="color:#500000">Architecture Design & Research Institute of Tongji University, Shanghai, China</strong>
-</div>
-
-
-## Awards & Honors
-<span id="awards" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* [2026] Second Place (Jury Vote), Graduate Poster Session, COA AI Symposium, TAMU, $250.
-* [2026] Environmental Perception and Behavior Geography (EPBG) Travel Grant, 2026 Annual Meeting of American Association of Geographers, $150.
-* [2026] International Geographic Information Fund (IGIF) Scholarship Award, 2026 Annual Meeting of American Association of Geographers, $1,200.
-* [2026] Applied Geography Specialty Group Annual Meeting Award, 2026 Annual Meeting of American Association of Geographers, $202.
-* [2026] Second Place, Geographic Information Science and Systems Specialty Group (GISSG) Student Honors Paper Competition (Third Author), 2026 Annual Meeting of American Association of Geographers.
-* [2026] 2025–2026 NSF I-GUIDE Spatial AI Challenge — GeoAgent4Disaster (Accepted Project).
-* [2026] Travel Grant, LAUP Department, TAMU, $600.
-* [2025] Travel Grant, Summer School on Cyberinfrastructure and Disaster Resilience, TAMU (funded by NSF), $200.
-* [2025] Ashok K. Dutt Award for Best Graduate Student Paper (**1st place**), Regional Development and Planning Specialty Group, 2025 Annual Meeting of American Association of Geographers, $200.
-* [2025] UCGIS I-GUIDE 2024–2025 Community Champions, $3,000 (Student Lead; PI: Dr. Xinyue Ye).
-* [2025] NVIDIA Support for Short-Term Compute Needs on "using digital twins and transformer networks to model & mitigate human heat stress".
-* [2025] Texas A&M Institute of Data Science (TAMIDS) Student Ambassador Scholarship, Domain Data Science Track, TAMU, $2,000.
-* [2025] Travel Grant, LAUP Department, TAMU, $600.
-* [2019–2022]	Academic Scholarship covering all tuition fees, TJU.
-* [2014–2019]	First-class Scholarships in academic performance (5%, **8 times**), SDUST.
-* [2014–2019]	First-class Corporate Scholarships (5%, **2 times**), SDUST.
-* [2014–2019]	"Outstanding Student Pioneer" (5%, **3 times**), SDUST.
-* [2019]	"Outstanding Graduate" of Shandong Province (5%).
-* [2019]	"Outstanding Student" in Science, Technology, and Innovation (5%), SDUST.
-* [2018]	National Best Leader Award, National Green Building Design Competition.
-* [2017]	Excellence Award, China Architectural Education/TSINGRUN Award Students’ Paper Competition.
-* [2016–2018]	Multiple national architecture and design competition awards (**11 times**)
-
-
-## Teaching Experience
-**Texas A&M University**  
-*Guest Lecturer*
-<span id="teaching" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* [Fall 2026] PLAN 625/URPN 325: GIS in Landscape and Urban Planning — *3D Tools in ArcGIS Pro: Mapping, Measuring, and Modeling the Vertical City*
-* [Fall 2026] PLAN 626/URPN 326: Advanced GIS — *Demographic Analysis: Acquisition, Modeling, and Analysis of Census Data With R*
-
-*Graduate Teaching Assistant*
-<span id="teaching" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* [Fall 2026, Spring 2026, Fall 2025] PLAN 626/URPN 326: Advanced GIS
-* [Fall 2026] PLAN 625/URPN 325: GIS in Landscape and Urban Planning (Online)
-* [Spring 2026, Fall 2025] PLAN 625/URPN 325: Introduction to GIS (Online)
-* [Spring 2026] PLAN 625/URPN 325: Introduction to GIS
-
-**Tongji University**  
-*Graduate Teaching Assistant*
-<span id="teaching" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* [Fall 2020] Design Studio III (Urban Planning)
-
-
-## Presentations
-*Conferences*
-<span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* **Gong, W.**, Yang, Y., Huang, X., Ye, X., Wu, K. Hyperlocal PM2.5 Mapping with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA (Oral).
-* **Gong, W.** Hyperlocal PM2.5 Inference with Low-Cost Sensors and Geospatial Foundation Model Embeddings for Environmental Hazard Assessment. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
-* **Gong, W.** Mapping Extreme Heat Exposure and Environmental Deprivation in Sub-Saharan African Slums. *2026 American Geophysical Union*, December 7-11, 2026, San Francisco, California, USA (Poster).
-* **Gong, W.** Toward Climate-Responsive Campuses: A Digital Twin Framework for High-Resolution Heat Stress Forecasting and Planning. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Oral).
-* Zhang, K., **Gong, W.*** Built Environment Disparities in Post-Wildfire Recovery: Evidence from California Using Cross-View Imagery and Large Language Models. *2026 Association of Collegiate Schools of Planning*, October 8-10, 2026, Pittsburgh, Pennsylvania, USA (Accepted). 
-* **Gong, W.** Forecasting Heat Stress with AI in Digital Twins. *2026 Texas A&M College of Architecture AI Symposium*, October 5–6, 2026, College Station, Texas, USA (Poster).
-* **Gong, W.** Hyperlocal PM2.5 Imputation from Sparse Sensors with Earth Embeddings and State Space-Enhanced Spatial Learning. *2026 International Symposium on Spatiotemporal Data Science*, August 7-8, 2026, Virginia Tech, Virginia, USA (Oral).
-* **Gong, W.**, Ye, X., Song, Y. Essential Infrastructure or Unavoidable Risk? Modeling Urban Park Visitation under Dual Climate and Crime Stressors with Large-Scale Mobility Data. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
-* Yang, Y., Zou, L., **Gong, W.**, Fu, K., Li, Z., Wang, S., Zhou, B., Cai, H., Tian, H. DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery. *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA (Oral).
-* **Gong, W.**, Ye, X., Wu, K., Jamonnak, S., Zhang, W., Yang, Y., Huang, X. Integrating Spatiotemporal Vision Transformer into Digital Twins for High-Resolution Heat Stress Forecasting in Campus Environments. *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA (Oral).
-* **Gong, W.**, Wu, K., Yang, Y., Zhang, W., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. *2024 Texas Weather Conference*, November 9, 2024, College Station, Texas, USA (Oral).
-* **Gong, W.**, Yang, Y., Zhang, W., Wu, K., Ye, X., Huang, X. Integrating high-resolution simulations and transformer network predictions for mitigating human heat stress: A digital twin of a Texas campus. *College of Architecture's 26th Annual Showcase*, October 3, 2024, Texas A&M University, College Station, Texas, USA (Poster).
-* **Gong, W.** Simulating and Predicting Spatial-Temporal Human Outdoor Heat Exposure: A Case Study on a Texas Campus. *The 2024 Symposium on Spatiotemporal Data Science: GeoAI for Social Sciences*, July 24, 2024, Virtual (Accepted).
-
-*Workshops*
-<span id="presentations" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* Yang, Y., **Gong, W.**, Zhang, K. DisasterVLP: Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models. *Summer School on Cyberinfrastructure and Disaster Resilience*, August 15, 2025, Texas A&M University, College Station, USA (Oral).
-* Gu, J., **Gong, W.**, Zhang, X. Analysis of the Spatial Distribution of Express Courier Stations and Assessment of Site Selection Effectiveness. *DigitalFUTURES 12th Summer Workshops*, July 2, 2022, Virtual (Oral).
-* **Gong, W.**, Huang, H., Zhang, X. Undoing Sprawl: Urban Agriculture as a Social Innovation. *Resizing the Urban Form in the Era of “Negative Population Growth” Workshop*, December 9, 2019, Columbia University, New York City, USA (Oral).
-
-
-## Services
-*Editorial Boards*
-<span id="services" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* Managing Editor: Computational Urban Science
-
-*Invited Reviewer*
-<span id="services" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* **GIScience and Geography:** International Journal of Geographical Information Science, Transactions in GIS, Journal of Transport Geography, Applied Geography, Journal of Geovisualization and Spatial Analysis, Geocarto International, Applied Spatial Analysis and Policy
-* **Urban Planning and Urban Studies:** Journal of Planning Education and Research, Landscape and Urban Planning, Cities, Sustainable Cities and Society, Computational Urban Science, City and Environment Interactions, Sustainable Futures
-* **Environmental Science and Climate:** Environmental Impact Assessment Review, Urban Climate, Environmental Monitoring and Assessment, Physics and Chemistry of the Earth, Frontiers in Environmental Science
-* **Transportation:** Transportation Research Part C, Journal of Transport and Land Use, Transportation Planning and Technology
-* **Multidisciplinary:** Technology in Society, Humanities and Social Sciences Communications, Scientific Reports, Frontiers in Psychology
-
-*Conference Organizations*
-<span id="services" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* **Co-Chair, Student Leadership:** 14th Symposium on Human Dynamics Research, *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA.
-* **Session Chair/Primary Organizer:** Symposium on Human Dynamics Research: Exposure, Adaptation, and Resilience to Climate Extremes and Environmental Hazards. *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA.
-* **Session Co-organizer:** Symposium on Human Dynamics Research: Advances in Dynamic Environmental Exposure, Mobility Patterns, and Health Outcomes in the Age of AI (1 & 2). *2027 Annual Meeting of American Association of Geographers*, February 8-12, 2027, New York City, New York, USA.
-* **Session Co-chair/Primary Organizer:** Symposium on Human Dynamics Research: Extreme Weather, Human Responses, and Urban Resilience (I & Ⅱ). *2026 Annual Meeting of American Association of Geographers*, March 17-21, 2026, San Francisco, California, USA.
-* **Session Chair/Primary Organizer:** Symposium on Human Dynamics Research: Urban Environmental Intelligence and Human-Climate Interactions (1 & 2). *2025 Annual Meeting of American Association of Geographers*, March 24-28, 2025, Detroit, Michigan, USA.
-
-*Professional Membership*
-<span id="services" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-* American Association of Geographers (AAG)
-* Association of Collegiate Schools of Planning (ACSP)
-* American Geophysical Union (AGU)
-* American Planning Association (APA)
-
-
-## Media Coverage
-<span id="media" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
-*	TAMIDS Announces 2025-2026 Cohort of Student Ambassadors. <a href="https://tamids.tamu.edu/2025/07/18/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank">[Link]</a>
-* Throwing Shade at Heatwaves: Tracking campus “hot spots” could help students stay cool in the Texas heat. <a href="https://engineering.tamu.edu/news/2024/09/throwing-shade-at-heatwaves.html" target="_blank">[Link]</a>
 
 
 <!-- 
