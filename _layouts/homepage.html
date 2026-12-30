@@ -328,6 +328,41 @@
         });
       }
 
+      // Keep native scrolling and mirror the position on phones.
+      var news = document.getElementById('news-list');
+      if (news && window.ResizeObserver && CSS.supports('writing-mode', 'vertical-lr')) {
+        var panel = news.parentElement;
+        var slider = panel.querySelector('input');
+        var arrows = panel.querySelectorAll('button');
+        var mobile = window.matchMedia('(max-width: 650px)');
+
+        function syncNewsPosition() {
+          slider.value = news.scrollTop;
+        }
+
+        function sizeNewsScrollbar() {
+          panel.classList.toggle('has-scroll', mobile.matches && news.scrollHeight > news.clientHeight);
+          if (!slider.clientHeight) return;
+          slider.max = news.scrollHeight - news.clientHeight;
+          var height = slider.clientHeight * news.clientHeight / news.scrollHeight;
+          slider.style.setProperty('--thumb-height', Math.max(28, height) + 'px');
+          syncNewsPosition();
+        }
+
+        slider.addEventListener('input', function () {
+          news.scrollTop = slider.valueAsNumber;
+        });
+        arrows.forEach(function (arrow, index) {
+          arrow.addEventListener('click', function () {
+            news.scrollBy(0, index === 0 ? -72 : 72);
+          });
+        });
+        news.addEventListener('scroll', syncNewsPosition, { passive: true });
+        mobile.addEventListener('change', sizeNewsScrollbar);
+        new ResizeObserver(sizeNewsScrollbar).observe(news);
+        document.fonts.ready.then(sizeNewsScrollbar);
+      }
+
       var teasers = document.querySelectorAll('.publications .teaser');
       if (!teasers.length) return;
 

@@ -21,12 +21,8 @@ Greetings,😀! I'm Wenjing Gong, a Ph.D. student in Urban and Regional Science 
 Feel free to contact me via email or LinkedIn. I’d be happy to connect!
 <!-- (Updated on 10/2026) -->
 
-<!-- 
-## News  
-<span id="news" style="display: block; margin-top: -100px; padding-top: 80px;"></span>
--->
-<div style="max-height: 230px; overflow-y: auto; padding: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); border-radius: 8px; background-color: #fafafa; font-size: 15px; line-height: 1.6;">
-  <ul style="list-style-type: disc; padding-left: 20px; margin: 0;">
+<div class="news-panel">
+  <ul id="news-list" aria-label="News" tabindex="0">
   <li><strong>[Dec. 2026]</strong> 📝 My first-author paper on hyperlocal environmental hazard modeling was accepted for publication in the <strong><em>International Journal of Geographical Information Science</em></strong>.🎉</li>
   <li><strong>[Nov. 2026]</strong> 🗣️ Invited to give a guest lecture on 3D GIS for the course <em>GIS in Landscape and Urban Planning</em> at TAMU.</li>
   <li><strong>[Oct. 2026]</strong> 😊 My two abstracts were accepted for presentation at <strong>AGU 2026</strong>, focusing on hyperlocal PM2.5 mapping with Earth embeddings and extreme heat exposure in African slums.</li>
@@ -50,6 +46,11 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
   <li><strong>[Oct. 2024]</strong> 🗣️ Presented a poster at the <em>College of Architecture's 26th Annual Showcase</em>, Texas A&M University.</li>
   <li><strong>[Aug. 2024]</strong> 🎓 Began Ph.D. program in Urban & Regional Science at Texas A&M University.</li>
   </ul>
+  <div class="news-scrollbar">
+    <button type="button" aria-label="Scroll news up" aria-controls="news-list"></button>
+    <input type="range" min="0" value="0" aria-label="News scroll position" aria-controls="news-list">
+    <button type="button" aria-label="Scroll news down" aria-controls="news-list"></button>
+  </div>
 </div>
 
 
@@ -237,7 +238,7 @@ Feel free to contact me via email or LinkedIn. I’d be happy to connect!
       <p class="topic">Demographic Analysis: Acquisition, Modeling, and Analysis of Census Data With R</p>
     </div>
   </article>
-  <h3 class="position">Graduate Teaching Assistant (GTA)</h3>
+  <h3 class="position">Graduate Teaching Assistant</h3>
   <p class="campus">Texas A&amp;M University</p>
   <article class="cv-row course">
     <span class="code">PLAN 626<br> URPN 326</span>
